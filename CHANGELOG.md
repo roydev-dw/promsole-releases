@@ -1,0 +1,76 @@
+# Novedades de Promsole
+
+## 0.1.14
+
+- ⌘+clic (Ctrl+clic en Windows) abre enlaces: las URLs en el navegador y `archivo:línea` en tu editor (configúralo en Configuración → Enlaces).
+- Los programas pueden copiar a tu portapapeles con OSC 52 (Neovim, tmux, SSH). Se puede desactivar en Configuración.
+- Nueva acción de bloque "Copiar como Markdown": comando y salida listos para pegar.
+- Windows: ya no parpadean consolas, el .exe tiene icono y "Abrir carpeta de datos" usa el Explorador (gracias a la PR #8).
+
+## 0.1.13
+
+- Las notificaciones ahora aparecen aunque Promsole esté en primer plano.
+- El aviso dice qué terminó y dónde: "✓ Terminó: npm run build · En mi-proyecto · tardó 12 s" o "✗ Falló: …" con el código de salida.
+
+## 0.1.12
+
+- Las notificaciones al terminar un comando ahora son nativas de macOS: al hacerles clic se abre Promsole, ya no el Editor de Scripts.
+- Se mantienen los sonidos: Glass cuando el comando termina bien y Basso cuando falla.
+- La primera vez macOS te pide permiso para que Promsole muestre notificaciones.
+
+## 0.1.11
+
+- Historial de pestañas cerradas en el menú +: "Reabrir pestaña cerrada" (⇧⌘T) y "Pestañas cerradas" con las últimas 10, su carpeta y hace cuánto las cerraste.
+- El historial se guarda entre sesiones; las pestañas cerradas en la sesión actual vuelven completas, con sus divisiones.
+- Al pasar el mouse por la carpeta y los selectores de la barra de estado aparece un realce redondeado.
+
+## 0.1.10
+
+- La Configuración usa todo el ancho de la ventana.
+- Botones con más aire y separados de su valor: "Abrir en Finder" ya no queda pegado a la ruta.
+- Filas del mismo alto, y el campo Iniciales alineado con los botones y con borde.
+
+## 0.1.9
+
+- Notificaciones de macOS al terminar un comando, con sonido y una marca en la pestaña; se activan en Configuración, donde eliges desde cuántos segundos avisar. Gracias a @jonathanleivag (#6).
+- La barra de pestañas se desplaza hacia el lado cuando hay muchas, con la rueda o la barra de scroll. Gracias a @jonathanleivag (#5).
+- Tus alias y funciones del shell se reconocen como comandos válidos al escribir. Gracias a @jonathanleivag (#7).
+
+## 0.1.8
+
+- Arrastra archivos o carpetas desde Finder a la ventana y se pega su ruta, lista para usar en el prompt o en el programa que esté corriendo. Gracias a @jonathanleivag (#4).
+- Íconos Nerd Font en la terminal: Neovim, eza, starship y compañía muestran sus íconos. Gracias a @jonathanleivag (#4).
+- En los workspaces, la pestaña marcada ahora sigue a la que eliges (clic, ⌘1…9 o barra lateral).
+- Los botones rojo, amarillo y verde de macOS quedan centrados con la barra superior.
+- Tooltips con esquinas redondeadas, más aire y sin tapar lo que escribes.
+- Tests que fallaban en Windows corregidos.
+
+## 0.1.7
+
+- Instala la skill de Promsole para Claude Code desde Configuración → Funciones → Claude Code: ves si está instalada o desactualizada y la instalas o actualizas con un botón. Gracias a @jonathanleivag (#3).
+- Corrección menor en Windows: sin avisos del compilador en el control remoto.
+
+## 0.1.6
+
+- Después de actualizar, Promsole te ofrece "Reiniciar ahora": guarda tus pestañas y workspaces, se cierra y se vuelve a abrir en la versión nueva.
+- En Windows te avisa que cierres y vuelvas a abrir la app para terminar.
+
+## 0.1.5
+
+- El buscador de la barra lateral usa el prompt ❯ en el color de acento del tema, igual que la línea de comandos.
+- Iconos de la barra lateral dibujados, con el mismo tamaño y grosor, y alineados con el texto.
+- Tarjetas de pestaña con espacio parejo, y el icono en color de acento solo en la pestaña activa.
+
+## 0.1.4
+
+- Campanita de novedades en la barra superior: un punto te avisa cuando hay una versión nueva y su panel te deja actualizar o buscar ahora.
+- La barra superior queda solo con la campanita y tus iniciales, ahora entre llaves ({GP}) y en el color de acento del tema.
+- El botón Actualizar ejecuta `brew update` antes de actualizar, para que Homebrew encuentre la versión nueva.
+
+## 0.1.3
+
+- Control remoto para agentes: Claude Code puede abrir pestañas, ejecutar comandos, leer su salida y armar workspaces en Promsole con `promsole ctl`, y cada acción la apruebas tú. Gracias a @jonathanleivag (#2).
+
+## 0.1.2
+
+- Aviso de nuevas versiones dentro de la app, con botón para actualizar con Homebrew o Scoop.
