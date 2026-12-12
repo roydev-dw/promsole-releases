@@ -32,7 +32,7 @@ En Windows, si aparece SmartScreen, elige **Más información → Ejecutar de to
 
 ## Si tenías Promsole
 
-- **Homebrew:** `brew update && brew upgrade` instala Void en lugar de Promsole.
+- **Homebrew:** `brew update && brew upgrade` instala Void en lugar de Promsole. Si Homebrew avisa que el tap no es de confianza, ejecuta antes `brew trust roydev-dw/tap`.
 - **Scoop:** `scoop update promsole` ya instala Void. Cuando quieras, pásate al nombre nuevo con `scoop uninstall promsole` y `scoop install roydev-dw/void-rift`.
 - Tu configuración, historial y pestañas se pasan solos la primera vez que abres Void.
 - macOS vuelve a pedirte permiso para las notificaciones, porque cambió el identificador de la app.
